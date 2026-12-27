@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS products(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,description TEXT,price REAL,stock INTEGER);
+INSERT OR IGNORE INTO products VALUES(1,'Keyboard','Wireless',25,6);
